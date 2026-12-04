@@ -1,0 +1,12 @@
+PROJETO COMPLETO - Meus Direitos na Pratica (Trabalho 2)
+
+1) Extraia o zip e abra a pasta "meusdireitos-app" no VS Code (File > Open Folder).
+2) No terminal (dentro dessa pasta; confira com "dir" que aparece package.json):
+
+   npm install
+   npx expo install --fix
+   npx expo start
+
+3) Escaneie o QR code com o Expo Go no celular.
+
+Se o "npx expo install --fix" perguntar algo, responda y.
